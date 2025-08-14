@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery - Discover Timeless Masterpieces</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            animation: fadeInDown 1s;
+        }
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeIn 1s 0.5s both;
+        }
+        .hero-btn {
+            animation: fadeInUp 1s 1s both;
+        }
+        .featured-title {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        .card-title {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        .btn-primary {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+            padding: 0.75rem 2rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: var(--hover-color);
+            border-color: var(--hover-color);
+            transform: translateY(-2px);
+        }
+        .btn-outline-primary {
+            color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+        .btn-outline-primary:hover {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+    </style>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Art Gallery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="container">
+            <div class="hero-text text-center">
+                <h1 class="animate__animated animate__fadeInDown">Discover the World of Art</h1>
+                <p class="animate__animated animate__fadeIn animate__delay-1s">Experience timeless masterpieces from renowned artists across centuries</p>
+                <a href="gallery.html" class="btn btn-light btn-lg mt-3 hero-btn animate__animated animate__fadeInUp animate__delay-2s">
+                    Explore Gallery <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <h2 class="featured-title animate__animated animate__fadeIn">Featured Collections</h2>
+        <div class="row g-4">
+            <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-1s">
+                <div class="card art-card h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-4">
+                            <i class="fas fa-palette fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Renaissance Masters</h5>
+                        <p class="card-text">Journey through time with masterpieces from the golden age of European art. Experience the brilliance of Da Vinci, Michelangelo, and more.</p>
+                        <a href="gallery.html" class="btn btn-outline-primary mt-3">View Collection</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-2s">
+                <div class="card art-card h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-4">
+                            <i class="fas fa-sun fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Impressionist Wonders</h5>
+                        <p class="card-text">Immerse yourself in the revolutionary world of Impressionism. Discover the beauty of light and color through new perspectives.</p>
+                        <a href="gallery.html" class="btn btn-outline-primary mt-3">View Collection</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-3s">
+                <div class="card art-card h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="mb-4">
+                            <i class="fas fa-cloud-moon fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Modern Expressions</h5>
+                        <p class="card-text">Explore the boundless creativity of modern art. From surrealism to abstract expressionism, witness art without limits.</p>
+                        <a href="gallery.html" class="btn btn-outline-primary mt-3">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 Art Gallery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script>
+        // Ensure this page is loaded as the homepage
+        if (window.location.pathname.endsWith('/')) {
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

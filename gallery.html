@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Art Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Art Gallery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Art Gallery</h2>
+        
+        <div class="row g-4">
+            <!-- Art Piece 1 -->
+            <div class="col-md-4">
+                <div class="card art-card h-100">
+                    <img src="images/artworks/starry-night.jpg" class="card-img-top" alt="Starry Night" style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">The Starry Night</h5>
+                        <p class="card-text">
+                            <strong>Artist:</strong> Vincent van Gogh<br>
+                            <strong>Year:</strong> 1889<br>
+                            <span class="text-muted">Post-Impressionist masterpiece depicting a night sky over a village</span>
+                        </p>
+                        <a href="art1.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Piece 2 -->
+            <div class="col-md-4">
+                <div class="card art-card h-100">
+                    <img src="images/artworks/mona-lisa.jpg" class="card-img-top" alt="Mona Lisa" style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Mona Lisa</h5>
+                        <p class="card-text">
+                            <strong>Artist:</strong> Leonardo da Vinci<br>
+                            <strong>Year:</strong> 1503-1519<br>
+                            <span class="text-muted">The most famous portrait in the world</span>
+                        </p>
+                        <a href="art2.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Piece 3 -->
+            <div class="col-md-4">
+                <div class="card art-card h-100">
+                    <img src="images/artworks/persistence-of-memory.jpg" class="card-img-top" alt="The Persistence of Memory" style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">The Persistence of Memory</h5>
+                        <p class="card-text">
+                            <strong>Artist:</strong> Salvador Dalí<br>
+                            <strong>Year:</strong> 1931<br>
+                            <span class="text-muted">Iconic surrealist painting with melting clocks</span>
+                        </p>
+                        <a href="art3.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Piece 4 -->
+            <div class="col-md-4">
+                <div class="card art-card h-100">
+                    <img src="images/artworks/girl-with-pearl.jpg" class="card-img-top" alt="Girl with a Pearl Earring" style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Girl with a Pearl Earring</h5>
+                        <p class="card-text">
+                            <strong>Artist:</strong> Johannes Vermeer<br>
+                            <strong>Year:</strong> 1665<br>
+                            <span class="text-muted">Dutch Golden Age portrait known as the 'Mona Lisa of the North'</span>
+                        </p>
+                        <a href="art4.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Piece 5 -->
+            <div class="col-md-4">
+                <div class="card art-card h-100">
+                    <img src="images/artworks/the-scream.jpg" class="card-img-top" alt="The Scream" style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">The Scream</h5>
+                        <p class="card-text">
+                            <strong>Artist:</strong> Edvard Munch<br>
+                            <strong>Year:</strong> 1893<br>
+                            <span class="text-muted">Expressionist masterpiece depicting existential anxiety</span>
+                        </p>
+                        <a href="art5.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 Art Gallery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Check if user is logged in
+        window.onload = function() {
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            if (!isLoggedIn) {
+                window.location.href = 'login.html';
+            }
+        }
+    </script>
+</body>
+</html>
